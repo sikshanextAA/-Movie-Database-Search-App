@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family/Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>MovieFinder</h1>
+            <form id="search-form">
+                <!-- UPDATED PLACEHOLDER TEXT -->
+                <input type="text" id="search-input" placeholder="Search for a movie...">
+            </form>
+        </header>
+
+        <main>
+            <p id="message-area">Explore our curated movie collection!</p>
+            <div id="movie-grid">
+                <!-- Movie cards will be inserted here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- The Modal for Movie Details -->
+    <div id="movie-modal" class="modal-backdrop hidden">
+        <div class="modal-content">
+            <button class="close-btn">&times;</button>
+            <img id="modal-poster" src="" alt="Movie Poster">
+            <div class="modal-info">
+                <h2 id="modal-title"></h2>
+                <p><strong>Year:</strong> <span id="modal-year"></span> | <strong>Rating:</strong> <span id="modal-rating"></span></p>
+                <p><strong>Director:</strong> <span id="modal-director"></span></p>
+                <h3>Plot</h3>
+                <p id="modal-plot"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
